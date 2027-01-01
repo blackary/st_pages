@@ -91,6 +91,7 @@ def _get_nav_from_toml(
                     title=page.name,
                     icon=translate_icon(page.icon),
                     url_path=page.url_path,
+                    default=page.default,
                 )
             )
 
@@ -106,6 +107,7 @@ def _get_nav_from_toml(
                     title=page.name,
                     icon=translate_icon(page.icon),
                     url_path=page.url_path,
+                    default=page.default,
                 )
             )
 
@@ -150,6 +152,7 @@ class Page:
     icon: str | None = None
     is_section: bool = False
     url_path: str | None = None
+    default: bool = False
 
     def __post_init__(self):
         _icon, _name = page_icon_and_name(Path(self.path))

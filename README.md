@@ -51,6 +51,7 @@ Contents of `.streamlit/pages.toml`
 path = "page1.py"
 name = "Home"
 icon = "🏠"
+default = true # Optional: choose the default page
 
 [[pages]]
 path = "other_pages/page2.py"
@@ -58,6 +59,9 @@ name = "Page 2"
 icon = ":books:"
 url_path = "my_books" # You can override the default url path for a page
 ```
+
+Set `default = true` on at most one page to make it the initial page. If omitted
+from all pages, Streamlit uses the first page as the default.
 
 Example with sections, `.streamlit/pages_sections.toml`:
 
